@@ -9,7 +9,7 @@ The two types are derivations of existing Unit UI types. The PanelContainer exte
   * Hire (PanelButton)
     * HireScrollView (PanelContainer)
 
-Each PanelContainer has a list of PanelButtons. Each PanelButton has a child PanelContainer. At startup, the framework starts at the root PanelContainer object and populates entire hierarchy for the side panel. It works something like ::
+Each PanelContainer has a list of PanelButtons. Each PanelButton can have a child PanelContainer, but it isn't required. At startup, the framework starts at the root PanelContainer object and populates entire hierarchy for the side panel. It works something like ::
 * Call Open on root PanelContainer
 * That panel container gets references to any buttons it contains
 * Foreach button in that container call show to initialize the button
